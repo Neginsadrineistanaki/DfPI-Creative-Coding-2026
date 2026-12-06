@@ -1,0 +1,24 @@
+:root { color-scheme: dark; }
+html, body, .gradio-container { background: #000 !important; color: #fff !important; font-family: Helvetica, Arial, sans-serif !important; }
+.gradio-container { max-width: 1600px !important; padding: 28px 32px 56px !important; --body-background-fill:#000; --background-fill-primary:#000; --background-fill-secondary:#090909; --block-background-fill:#000; --block-border-color:#333; --block-radius:0px; --input-background-fill:#080808; --input-border-color:#444; --input-radius:0px; --body-text-color:#fff; --block-label-text-color:#bbb; --body-text-color-subdued:#aaa; --button-primary-background-fill:#fff; --button-primary-background-fill-hover:#ddd; --button-primary-text-color:#000; --button-secondary-background-fill:#080808; --button-secondary-background-fill-hover:#222; --button-secondary-text-color:#fff; }
+* { font-family: Helvetica, Arial, sans-serif !important; box-shadow: none !important; }
+h1 {font-size:26px !important;font-weight:400 !important;letter-spacing:-.7px;line-height:1.15 !important;margin-bottom:6px !important;}
+h2,h3 {font-size:16px !important;font-weight:400 !important;}
+p {font-size:13px;line-height:1.5;}
+.studio-header {border-bottom:1px solid #444;padding:0 0 20px;margin-bottom:16px;display:flex;align-items:flex-end;justify-content:space-between;gap:18px;}
+.studio-header p {color:#aaa;margin:0;}
+.studio-header .index {font-size:12px;color:#aaa;white-space:nowrap;}
+button, input, textarea, select, .block, .gallery-item, .tabitem, .tabs, .form {border-radius:0 !important;}
+button {font-size:13px !important;font-weight:400 !important;}
+button.primary {background:#fff !important;color:#000 !important;border:1px solid #fff !important;}
+button.secondary {background:#000 !important;color:#fff !important;border:1px solid #555 !important;}
+.tab-nav {border-bottom:1px solid #444 !important;margin-bottom:20px !important;}
+.tab-nav button {background:#000 !important;color:#999 !important;border:0 !important;padding:12px 24px 12px 0 !important;}
+.tab-nav button.selected {color:#fff !important;text-decoration:underline;text-underline-offset:8px;}
+label,.caption {color:#bbb !important;}
+.gallery-item {background:#080808 !important;border:1px solid #222 !important;}
+.gallery-item.selected {border-color:#fff !important;}
+.gallery-item .caption {background:#000 !important;font-size:11px !important;}
+.section-note {color:#aaa !important;font-size:12px !important;}
+footer {display:none !important;}
+@media(max-width:800px){.gradio-container{padding:18px 12px !important;}.studio-header{display:block;}.studio-header .index{margin-top:12px;}}
