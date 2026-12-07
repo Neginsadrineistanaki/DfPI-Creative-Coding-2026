@@ -26,7 +26,8 @@ The scripts were developed and tested on my local computer. Some file paths and 
 
 ## Submission Links
 
-- Datasets — OneDrive (to be added)
-- Process film — (to be added)
+- [Skills Portfolio — Term 01 (PDF)](https://liveuclac-my.sharepoint.com/:b:/g/personal/ucbvns7_ucl_ac_uk/IQC8EpQ9VxYPQ5ErMW4M-ggGAf4nTRzi9pyvj0gpYfRa-tw?e=sDDbdP)
+- [Creative Coding — Process Film](https://liveuclac-my.sharepoint.com/:v:/g/personal/ucbvns7_ucl_ac_uk/IQBwRzscgSYIS5UmvzoEunZ8AYa0TuTVPLKJuYc97hCFFW8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jeEhvs)
+- [Dataset Archive — OneDrive](https://liveuclac-my.sharepoint.com/:f:/g/personal/ucbvns7_ucl_ac_uk/IgC4vZqXCHB8T6y0K2NPX_5TAZikmK6YQa-m3dA5BGjvdME?e=pNLLdX)
 
 Developed during the Creative Coding workshops led by Ioana Drogeanu at The Bartlett, UCL.
